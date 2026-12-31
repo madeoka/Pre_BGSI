@@ -1,4 +1,4 @@
-# A Preliminary Bio-Geotechnical Stability Index for Volcanic Slopes with Elephant Grass in Bali
+# Preliminary Bio-Geotechnical Stability Index for Volcanic Slopes with Elephant Grass in Bali
 
 ## Modeled factor of safety and AHP-weighted BGSI under existing conditions
 
@@ -74,8 +74,3 @@ The study used Sentinel-2 surface reflectance from 1 January through 10 August 2
 The archived run covered 33,214 grid cells. Its median FS was **1.3720** and its median AHP-weighted BGSI was **48.4993**. These values are reference checks for the original data. The notebook derives both maps from the supplied inputs.
 
 The study uses inverse-distance weighting for soil variables with at least three valid observations. Estimates beyond the sampled area are extrapolations. The AHP calculation retains all 15 global weights. For criteria without a local measurement, the notebook applies the study assumption given in the AHP calculation cell. The physical model uses the corresponding 1 m medians for missing soil parameters and caps cohesion at its median.
-
-## Keeping the study files private
-
-Keep source files in `inputs/` and generated maps in `outputs/`. Both folders are excluded by `.gitignore`. Before sharing a notebook after a local calculation, switch back to `MODE = "reference"`, restart the kernel, run all cells and save.
-
